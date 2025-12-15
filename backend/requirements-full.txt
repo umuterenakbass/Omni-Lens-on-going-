@@ -1,0 +1,5 @@
+-r requirements.txt
+-r requirements-db.txt
+-r requirements-vision.txt
+-r requirements-audio.txt
+-r requirements-prediction.txt

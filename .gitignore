@@ -1,0 +1,62 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# VS Code
+.vscode/
+.history/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.so
+*.egg-info/
+.eggs/
+.python-version
+.venv/
+venv/
+ENV/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+
+# Node / Next.js
+node_modules/
+.next/
+.next-static/
+.npm/
+yarn-error.log
+pnpm-lock.yaml
+npm-debug.log*
+.next/cache/
+
+# Logs
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Docker
+**/.dockerignore
+**/docker-credential-*
+
+# Misc
+coverage/
+.cache/
+*.swp
+*.swo
+*.orig

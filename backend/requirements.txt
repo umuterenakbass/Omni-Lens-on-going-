@@ -1,0 +1,13 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+pydantic==2.7.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+orjson==3.10.7
+requests==2.32.3
+httpx==0.27.0
+kafka-python==2.0.2
+psycopg2-binary==2.9.9
+
+# Additional service-specific dependencies moved to separate layered files under backend/requirements-*.txt
+# Install only what you need initially to bring gateway up. Later concatenate or use pip -r on full.
